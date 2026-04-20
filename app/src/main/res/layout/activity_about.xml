@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#C6E7FF"
+    tools:context=".AboutActivity">
+<TextView
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="About App"
+    android:textSize="40sp"
+    android:textColor="@color/white"
+    android:background="@drawable/shape"
+    android:textAlignment="center"
+    android:textStyle="bold"
+    android:padding="5dp"/>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="10dp"
+        android:layout_margin="10dp"
+        android:background="@drawable/form_bg_shape">
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="This is sokogarden , i created this app to leaen more about android development i learned about activities , many more. Time to create my ownintents, ads and "
+            android:background="@drawable/edittext_shape"
+            android:padding="15dp"
+            android:textSize="20sp"
+            android:id="@+id/about_text"/>
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Speak now"
+            android:textSize="20sp"
+            android:layout_margin="20dp"
+            android:textColor="@color/white"
+            android:backgroundTint="#FFDDAE"
+            android:id="@+id/speak_button"/>
+    </LinearLayout>
+</LinearLayout>

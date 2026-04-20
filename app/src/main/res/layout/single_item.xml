@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:orientation="vertical"
+    android:layout_height="match_parent"
+    >
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="250dp"
+        android:src="@drawable/ic_launcher_background"
+        android:scaleType="centerCrop"
+        android:layout_margin="5dp"
+        android:id="@+id/product_photo"/>
+<!--    textview for product photo-->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Product Name"
+        android:textSize="20sp"
+        android:textAlignment="center"
+        android:textColor="@color/black"
+        android:textStyle="bold"
+        android:layout_marginTop="5dp"
+        android:id="@+id/product_name"/>
+<!--    text view for product description-->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="This is the product description"
+        android:textSize="15sp"
+        android:layout_margin="10dp"
+        android:textColor="@color/black"
+        android:id="@+id/product_description"/>
+<!--    textniew for product cost-->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="KES 100"
+        android:layout_margin="10dp"
+        android:textColor="#FBB50A"
+        android:textStyle="bold"
+        android:textSize="20sp"
+        android:id="@+id/product_cost"/>
+
+<!--purchase now button-->
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Purchase now"
+        android:textSize="20sp"
+        android:layout_margin="20dp"
+        android:textColor="@color/white"
+        android:backgroundTint="@color/black"
+        android:id="@+id/purchase"/>
+
+</LinearLayout>
